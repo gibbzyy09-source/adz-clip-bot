@@ -4,7 +4,7 @@
 <body><div class="wrap doc">
 <nav><a class="brand" href="./">🎬 Adz's Clip Bot</a><a href="./#plans">Plans</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://discord.gg/FW2eNZBqt6">Discord</a></nav>
 <h1>Privacy policy</h1>
-<p><em>Last updated: 16 December 2026</em></p>
+<p><em>Last updated: 17 December 2026</em></p>
 <p>This policy explains what Adz's Clip Bot ("the bot", "we") collects, why, and what you can do about it. The bot runs in the Adz's Clip Bot Discord server and is operated by the server owner in the United Kingdom.</p>
 
 <h2>What we collect</h2>
@@ -24,23 +24,38 @@
 <h2>AI processing</h2>
 <p>When you use Jarvis features (hooks, titles, captions, "make it funnier"), the clip's transcript and short context such as the streamer's name are sent to Anthropic's Claude AI model to write the text. Speech in clips is transcribed on our own computer. We don't send your Discord account details to the AI.</p>
 
+<h2 id="accounts">Connecting your YouTube, TikTok or Instagram</h2>
+<p>You can choose to connect your own accounts with the <code>/connect</code> command, so the bot can post the clips you make to them. This is optional. You sign in on YouTube's, TikTok's or Instagram's own page, so we never see your password.</p>
+<ul>
+<li><strong>What we receive:</strong> a sign-in token that lets the bot act for that account, plus the account's display name or username so we can show you which account is connected.</li>
+<li><strong>What it's used for:</strong> only to post a clip when <em>you</em> press a post button on one of your own exports. We never post anything you didn't choose, read your messages, follow or like on your behalf, or look at your audience data.</li>
+<li><strong>Where it's stored:</strong> tokens are kept only in the encrypted macOS Keychain on the computer that runs the bot. They're never put in files, logs or backups, and never shared or sold.</li>
+<li><strong>Removing it:</strong> use <code>/connect</code> → Disconnect and your token is deleted straight away. You can also remove access from the platform: <a href="https://myaccount.google.com/permissions">Google account permissions</a>, TikTok (Settings → Security → Apps and services permissions), or Instagram (Settings → Website permissions / Apps and websites).</li>
+</ul>
+
 <h2>YouTube and Google data</h2>
-<p>The bot uses <strong>YouTube API Services</strong> to upload approved clips to the server owner's own YouTube channel. Only the server owner connects a Google account; members never sign in to Google through the bot.</p>
+<p>The bot uses <strong>YouTube API Services</strong> to upload clips to the YouTube channel of the person who made them (the server's own channel, or a member's channel they connected).</p>
 <ul>
 <li><strong>What it can do:</strong> upload videos (<code>youtube.upload</code>) and read basic channel details such as the channel name (<code>youtube.readonly</code>).</li>
-<li><strong>Where it's stored:</strong> the Google sign-in token is kept only in the macOS Keychain on the computer that runs the bot. It is never shared or sold, and it is used only to upload the clips the owner approves.</li>
 <li><strong>Limited Use:</strong> our use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
-<li><strong>Revoking access:</strong> access can be removed at any time at <a href="https://myaccount.google.com/permissions">Google security settings</a>.</li>
+<li><strong>Revoking access:</strong> at any time at <a href="https://myaccount.google.com/permissions">Google security settings</a>, or with <code>/connect</code> → Disconnect.</li>
 </ul>
 <p>By using the bot's YouTube features you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's processing is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
+<h2>TikTok and Instagram data</h2>
+<p>For TikTok we ask for your basic profile (display name) and permission to upload videos to your TikTok inbox as drafts (<code>user.info.basic</code>, <code>video.upload</code>); you finish and publish the post yourself in the TikTok app. For Instagram we ask for your basic profile and permission to publish Reels (<code>instagram_business_basic</code>, <code>instagram_business_content_publish</code>). TikTok's and Meta's own privacy policies cover what they do with your data.</p>
+
+<h2 id="delete">Deleting your data</h2>
+<p>To delete your connected accounts, use <code>/connect</code> → Disconnect. To delete everything else we hold about you (usage records, settings, plan history, studio), ask in #help or message the server owner on <a href="https://discord.gg/FW2eNZBqt6">Discord</a> and we'll delete it within 30 days and confirm when it's done.</p>
+
 <h2>How long we keep it</h2>
 <ul><li>Video files, renders and exports are deleted automatically after <strong>24 hours</strong>.</li>
+<li>Connected-account tokens are kept until you disconnect, or until the platform expires them.</li>
 <li>Usage records keep only the most recent 500 exports per person, and plan records last while your plan is active.</li>
 <li>Messages you post stay in Discord until you or the server's staff delete them.</li></ul>
 
 <h2>Sharing</h2>
-<p>We don't sell your data. It goes only to the services that make the bot work: Discord, Anthropic (AI text) and, for the owner's own uploads, Google/YouTube.</p>
+<p>We don't sell your data. It goes only to the services that make the bot work: Discord, Anthropic (AI text) and, when you post a clip, the platform you post it to (Google/YouTube, TikTok or Instagram).</p>
 
 <h2>Your rights</h2>
 <p>Under UK GDPR you can ask for a copy of your data, ask for it to be corrected or deleted, or object to how it's used. Ask in the server's #help channel or message the server owner on Discord: <a href="https://discord.gg/FW2eNZBqt6">discord.gg/FW2eNZBqt6</a>. If you leave the server, you can ask us to delete your records. You can also complain to the UK Information Commissioner's Office (ico.org.uk).</p>
